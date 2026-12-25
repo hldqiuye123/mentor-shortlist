@@ -3,6 +3,9 @@ const links = [...document.querySelectorAll('.mail nav a')];
 const copies = document.getElementById('copies');
 const notice = document.getElementById('notice');
 const nameState = document.getElementById('copy-state');
+const shareButton=document.getElementById('share-template');
+const shareState=document.getElementById('template-state');
+const shareLink=document.getElementById('template-link');
 let current, generation = 0;
 function fit(){
   const fields = document.getElementById(current.hash.slice(1)).querySelectorAll('textarea');
@@ -14,6 +17,8 @@ function fit(){
 function clearNotice(){
   generation++;
   notice.textContent = nameState.textContent = '';
+  shareState.textContent='';
+  shareLink.hidden=true;
 }
 function selectDraft(){
   const found = links.find(a => a.hash === location.hash);
@@ -65,3 +70,28 @@ Array.from(copies.children).forEach((button,i)=>{
 const copyName = document.getElementById('copy-name');
 copyName.onclick = ()=>copy(null);
 copies.hidden = copyName.hidden = false;
+shareButton.hidden=false;
+shareButton.onclick=async ()=>{
+  clearNotice();
+  const revision=generation;
+  // Only share the published address and one of the four static tabs.
+  const url=document.querySelector('link[rel="canonical"]').href+current.hash;
+  if(navigator.share){
+    try{
+      await navigator.share({title:current.textContent+' · 英文套磁模板',url});
+      return;
+    }catch(error){
+      if(error.name==='AbortError'||revision!==generation)return;
+    }
+  }
+  try{
+    await navigator.clipboard.writeText(url);
+    if(revision===generation)shareState.textContent='已复制模板链接，不含你填写的内容。';
+  }catch{
+    if(revision!==generation)return;
+    shareLink.value=url;
+    shareLink.hidden=false;
+    shareLink.select();
+    shareState.textContent='请手动复制链接，不含你填写的内容。';
+  }
+};
