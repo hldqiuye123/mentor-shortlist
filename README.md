@@ -8,6 +8,8 @@
 
 **准备联系导师？** 选择第一封邮件的模板：[考研复试](https://hldqiuye123.github.io/mentor-shortlist/kaoyan.html) · [保研推免](https://hldqiuye123.github.io/mentor-shortlist/contact.html) · [博士申请](https://hldqiuye123.github.io/mentor-shortlist/phd.html)。附课程项目示例和发信前检查清单。主题、正文可分别复制，未替换的全角方括号会有提醒。切换阶段会保留本页各自的草稿和勾选项，刷新或关闭前请复制。分享链接仅含阶段，不含填写内容。
 
+**没发过论文，复试时第一封邮件怎么写？** 看一个路口车流统计的毕设例子，试着写清「我做了什么、读到了什么、想请教什么」。[打开复试长图](https://hldqiuye123.github.io/mentor-shortlist/kaoyan-guide.png) · [单页 PDF](https://hldqiuye123.github.io/mentor-shortlist/kaoyan-guide.pdf)。这两份是单独提供的固定示例，不含个人草稿。
+
 离线包内打开 `contact.html`，即可切换复试、推免和申博邮件，分别打印。另附的 [单页打印 PDF](./mentor-contact.pdf) 仅含推免邮件。
 
 **示例**：毕设是夜间行人检测，两个实验室都做弱光。一个组看图像还原，另一个组看检测漏检。在第二组的论文里查有没有单独评估行人，记录证据后再回院系官网核实招生要求。
