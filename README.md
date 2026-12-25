@@ -1,6 +1,6 @@
 # 选导师对照表 · Mentor Shortlist
 
-[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表和邮件模板（ZIP，约 415 KB）](https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.0.0/mentor-shortlist-v1.0.0.zip)
+[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表和邮件模板（ZIP，含复试、推免、申博）](https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.1.0/mentor-shortlist-v1.1.0.zip)
 
 无需登录。离线使用时请先解压整个文件夹，再用浏览器打开 `index.html`。发给同学时请分享上面的链接，不要转发自己填过的 CSV。
 
@@ -8,7 +8,7 @@
 
 **准备联系导师？** 选择第一封邮件的模板：[考研复试](https://hldqiuye123.github.io/mentor-shortlist/contact.html#exam) · [保研推免](https://hldqiuye123.github.io/mentor-shortlist/contact.html#recommend) · [博士申请](https://hldqiuye123.github.io/mentor-shortlist/contact.html#phd)。附课程项目示例和发信前检查清单。主题、正文可分别复制，未替换的全角方括号会有提醒。切换阶段会保留本页各自的草稿和勾选项，刷新或关闭前请复制。分享链接仅含阶段，不含填写内容。
 
-旧版 [单页打印 PDF](./mentor-contact.pdf) 和 v1.0.0 离线包只含推免邮件。三类模板可在新版网页上切换后分别打印。
+离线包内打开 `contact.html`，即可切换复试、推免和申博邮件，分别打印。另附的 [单页打印 PDF](./mentor-contact.pdf) 仅含推免邮件。
 
 **示例**：毕设是夜间行人检测，两个实验室都做弱光。一个组看图像还原，另一个组看检测漏检。在第二组的论文里查有没有单独评估行人，记录证据后再回院系官网核实招生要求。
 
