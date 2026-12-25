@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://hldqiuye123.github.io/mentor-shortlist/contact.html">
-<script src="contact.js" defer></script>
-<title>联系导师的第一封邮件：考研复试、保研推免、博士申请模板</title>
-<meta name="description" content="考研复试、保研、申博联系导师的邮件模板。没有论文也能从真实项目出发，写清自己做过什么、读过什么、想问什么。可编辑、打印，附发信前检查清单。">
+<script src="contact.js?v=3" defer></script>
+<title>保研推免怎么联系导师？没论文也能改的第一封邮件模板</title>
+<meta name="description" content="写保研夏令营或预推免的联系邮件，用真实课程项目展示研究兴趣。可编辑推免邮件主题、正文，含一组改写示例和发信前检查清单。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="保研推免怎么联系导师？没论文也能改的第一封邮件模板">
+<meta property="og:description" content="写保研夏令营或预推免的联系邮件，用真实课程项目展示研究兴趣。可编辑推免邮件主题、正文，含一组改写示例和发信前检查清单。">
 <style>
 @page{size:A4;margin:16mm}
 *{box-sizing:border-box}
@@ -63,16 +66,17 @@ button{font:inherit;font-weight:600;cursor:pointer;background:white;color:#00645
 </style>
 </head>
 <body>
-<main>
+<main data-initial="recommend">
 <header><span>联系导师手记</span><a class="screen" href="#find">微信 · ScholarReach</a></header>
 <h1>推免｜第一封联系邮件</h1>
-<p>没发过论文？写自己做过的项目。先确认院系允许直接联系导师。</p>
+<p id="lead">没发过论文？写自己做过的项目。先确认院系允许直接联系导师。</p>
 <nav class="entry screen" aria-label="下一步"><a href="#draft">填写邮件模板 ↓</a><a href="#find">用简历找导师 ↓</a></nav>
-<p class="hint screen">复试、推免、申博可切换。刷新前请复制。</p>
-<h2><span>01</span>用项目说明你的兴趣</h2>
+<p class="hint screen">可切换申请阶段。刷新前请复制草稿。</p>
+<noscript><nav class="screen"><a href="kaoyan.html">考研复试</a> · <a href="contact.html">保研推免</a> · <a href="phd.html">博士申请</a></nav></noscript>
+<h2><span>01</span><strong id="topic">用项目说明你的兴趣</strong></h2>
 <div class="example">
-<p><b>原句：</b>我对您的研究很感兴趣，熟悉 Python，希望加入课题组。</p>
-<p><b>改写（虚构示例）：</b>我在课程项目里负责检查行人检测的漏检样本，发现逆光下的行人最容易被漏掉。读到您把夜间样本按照明条件分组评估，我想请教，组里接下来会单独研究车灯逆光的情况吗？</p>
+<p><b>原句：</b><span id="before">我对您的研究很感兴趣，熟悉 Python，希望加入课题组。</span></p>
+<p><b>改写（虚构示例）：</b><span id="after">我在课程项目里负责检查行人检测的漏检样本，发现逆光下的行人最容易被漏掉。读到您把夜间样本按照明条件分组评估，我想请教，组里接下来会单独研究车灯逆光的情况吗？</span></p>
 </div>
 <h2 id="draft"><span>02</span>只问一个具体问题</h2>
 <div class="screen" role="group" aria-label="申请阶段" id="stages" hidden>
@@ -80,7 +84,7 @@ button{font:inherit;font-weight:600;cursor:pointer;background:white;color:#00645
 <button type="button" data-stage="recommend">保研推免</button>
 <button type="button" data-stage="phd">博士申请</button>
 </div>
-<p id="stage-tip" class="screen hint" aria-live="polite"></p>
+<p id="stage-tip" class="screen hint" aria-live="polite">还没确定推免资格时，写清目前的申请计划即可。</p>
 <div class="mail" spellcheck="false">
 <div class="subject">主题：<textarea id="subject" rows="2" autocomplete="off" aria-label="邮件主题">［入学年份］推免咨询 · ［具体方向］ · ［学校］［姓名］</textarea><span class="paper"></span></div>
 <textarea id="body" class="body" rows="12" autocomplete="off" aria-label="邮件正文">［姓氏］老师您好！

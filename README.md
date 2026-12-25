@@ -6,7 +6,7 @@
 
 为考研复试、保研和申博准备的中文小工具。每位导师一行，把想解决的问题、最近读过的论文、还需要确认的事情放在一起，记录联系进度。可打印、导出 CSV，空表导出也可直接当模板用。
 
-**准备联系导师？** 选择第一封邮件的模板：[考研复试](https://hldqiuye123.github.io/mentor-shortlist/contact.html#exam) · [保研推免](https://hldqiuye123.github.io/mentor-shortlist/contact.html#recommend) · [博士申请](https://hldqiuye123.github.io/mentor-shortlist/contact.html#phd)。附课程项目示例和发信前检查清单。主题、正文可分别复制，未替换的全角方括号会有提醒。切换阶段会保留本页各自的草稿和勾选项，刷新或关闭前请复制。分享链接仅含阶段，不含填写内容。
+**准备联系导师？** 选择第一封邮件的模板：[考研复试](https://hldqiuye123.github.io/mentor-shortlist/kaoyan.html) · [保研推免](https://hldqiuye123.github.io/mentor-shortlist/contact.html) · [博士申请](https://hldqiuye123.github.io/mentor-shortlist/phd.html)。附课程项目示例和发信前检查清单。主题、正文可分别复制，未替换的全角方括号会有提醒。切换阶段会保留本页各自的草稿和勾选项，刷新或关闭前请复制。分享链接仅含阶段，不含填写内容。
 
 离线包内打开 `contact.html`，即可切换复试、推免和申博邮件，分别打印。另附的 [单页打印 PDF](./mentor-contact.pdf) 仅含推免邮件。
 
