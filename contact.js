@@ -113,6 +113,8 @@ if (byId('stages')) {
       subject: subject.value, body: body.value, checked: checks.map(el => el.checked)
     });
     active = stage;
+    const caption = { exam: '复试', recommend: '推免', phd: '博士申请' }[stage];
+    document.querySelector('h1').textContent = caption + '｜第一封联系邮件';
     resetNotice();
     const draft = drafts.get(stage) || templates.get(stage);
     subject.value = draft.subject;
@@ -131,9 +133,23 @@ if (byId('stages')) {
   };
   byId('stages').hidden = false;
   byId('share-stage').hidden = false;
-  const initial = location.hash.slice(1);
-  choose(templates.has(initial) ? initial : 'recommend');
-  window.addEventListener('hashchange', () => choose(location.hash.slice(1)));
+  function followLink() {
+    const route = /^#(exam|recommend|phd)(?:\/(draft|find))?$/.exec(location.hash);
+    if (route) choose(route[1]);
+    else if (!active) choose('recommend');
+    if (route?.[2]) byId(route[2]).scrollIntoView();
+  }
+  followLink();
+  window.addEventListener('hashchange', followLink);
+  for (const link of document.querySelectorAll('a[href="#draft"],a[href="#find"]')) {
+    link.addEventListener('click', event => {
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const target = '#' + active + '/' + link.hash.slice(1);
+      if (location.hash === target) followLink();
+      else location.hash = target;
+    });
+  }
   byId('share-stage').onclick = async () => {
     resetNotice();
     const atClick = revision;
