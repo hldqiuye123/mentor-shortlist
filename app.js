@@ -118,6 +118,7 @@ $('copy-name').onclick = async () => {
     $('copy-state').textContent = '请手动复制：ScholarReach';
   }
 };
+$('copy-name').hidden = false;
 $('add').onclick = () => edit(-1);
 $('cancel').onclick = () => $('editor').close();
 $('form').elements.who.oninput = e => e.target.setCustomValidity('');

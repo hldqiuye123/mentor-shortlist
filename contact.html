@@ -46,13 +46,15 @@ button{font:inherit;font-weight:600;cursor:pointer;background:white;color:#00645
 #find a{margin:auto;text-align:center;font-size:14px}
 #find img{display:block;width:144px;height:144px;border-radius:12px;margin-bottom:4px}
 #find button{margin-top:6px}
+#find a[download]{display:inline-block;padding:10px 0;margin-left:6px;text-decoration:underline;text-underline-offset:4px}
+#name-state:not(:empty){display:block;margin-top:8px}
 @media screen and (max-width:560px){main{padding:18px}header,.hint,footer{font-size:14px}.mail,.example{padding:10px 12px}}
 @media print{body{font-size:11.5pt;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{max-width:none;padding:0}.screen,.enhanced #body,.enhanced #subject{display:none!important}.enhanced .paper{display:block}label,footer,h2{break-inside:avoid}h2{break-after:avoid}}
 </style>
 </head>
 <body>
 <main>
-<header><span>保研申请手记</span><a class="screen" href="#find">还没选好导师？ ↓</a></header>
+<header><span>保研申请手记</span><a class="screen" href="#find">用简历找导师 ↓</a></header>
 <h1>没发过论文，第一封邮件写什么？</h1>
 <p>从一个你亲手做过的实验、课程项目或调研写起。先查院系通知；如果要求统一报名或不接受提前联系，就按规定走。</p>
 <p class="hint screen">在<a href="#draft">第 2 部分</a>改写邮件，主题和正文可分别复制。内容只留在本页，刷新前请复制或打印。</p>
@@ -87,7 +89,9 @@ button{font:inherit;font-weight:600;cursor:pointer;background:white;color:#00645
 <div><h2>还不知道写给谁？</h2>
 <p>微信搜小程序 <b>ScholarReach</b>，用简历匹配导师，查看相关论文和邮箱线索。</p>
 <p class="hint">部分功能用积分。草稿不会同步。</p>
+<p class="hint">微信内长按识别。也可以把码存到相册，再用微信「扫一扫」选图。</p>
 <button hidden type="button" id="copy-name" class="primary">复制小程序名</button>
+<a href="scholarreach.jpg" download="ScholarReach.jpg" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">下载小程序码</a>
 <span role="status" id="name-state"></span></div>
 <a href="scholarreach.jpg" target="_blank" rel="noopener noreferrer"><img src="scholarreach.jpg" width="144" height="144" alt="ScholarReach 正式小程序码">微信扫码 · 点开放大</a></section>
 <footer><a href="#draft" class="screen">返回邮件 ↑</a><a class="screen" href="https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.0.0/mentor-shortlist-v1.0.0.zip" target="_blank" rel="noopener noreferrer">下载空白模板 ZIP</a><a href="https://hldqiuye123.github.io/mentor-shortlist/" target="_blank" rel="noopener noreferrer">打开选导师对照表，记录联系进度</a></footer>
