@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="免费整理考研复试、保研和申博导师名单。对照近期论文、研究问题、联系要求和跟进状态，导出 CSV 或打印。无需注册，本地保存。">
+<title>选导师对照表 · 考研复试 / 保研 / 申博 | ScholarReach</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><b><span class="mark">▤</span> ScholarReach</b><a href="#find">还没找到导师？ ↓</a></header>
+<main>
+<section class="intro">
+<div><small>申请手记　/　01</small>
+<h1>选导师对照表</h1>
+<p>哪位老师值得先联系？把你的项目和对方的论文放在一起看。</p></div>
+<div class="tools"><button id="print">打印</button><button id="export">导出 CSV ↓</button><button class="primary" id="add">＋ 添加导师</button></div>
+</section>
+<noscript>请启用 JavaScript 以使用本地对照表。</noscript>
+<div class="bar"><strong id="numbers"></strong><span id="info" role="status"></span></div>
+<div id="list"></div>
+<details id="example" open>
+<summary>示例 · 两个组都做「弱光」，做夜间行人检测该先读哪篇？</summary>
+<div class="examples">
+<article><small>实验室 A　/　图像增强</small><h3>怎样还原暗处的细节？</h3>想做夜景提亮、降噪，可以先看这个组。如果目标是减少漏检，还得确认他们有没有测检测效果。</article>
+<article><small>实验室 B　/　目标检测</small><h3>怎样减少夜间漏检？</h3>更接近你的任务。先翻实验表，确认有没有单列行人的检测结果，再查近期是否延续这个方向。</article>
+</div><p>以上是虚构的对照示例。招生与联系要求请以院系最新通知为准。</p>
+</details>
+<section id="find"><div><small>微信小程序　/　ScholarReach</small><h2>名单里还缺几位？</h2><p>在微信小程序搜索 <b>ScholarReach</b>，用简历匹配导师，查看相关论文和邮箱线索。部分功能需要积分。</p><p>表格内容不会同步到小程序。联系前，请到学校主页核实邮箱。</p></div><a href="scholarreach.jpg"><img src="scholarreach.jpg" alt="放大 ScholarReach 正式小程序码" width="144" height="144"></a></section>
+<footer>免费工具 · 无需登录 · 只在当前浏览器保存，清理网站数据会丢失。请及时导出备份，勿在共享设备上填写隐私信息。</footer>
+</main>
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="form">
+<h2 id="editTitle">添加导师</h2>
+<label>导师或课题组<input name="who" required maxlength="96" placeholder="姓名 · 学校或实验室"></label>
+<label>我的研究问题<input name="topic" maxlength="180" placeholder="例：夜间行人漏检"></label>
+<label>近期论文或项目证据<textarea name="paper" maxlength="600" placeholder="写下标题、出处和能接上自己项目的实验"></textarea></label>
+<label>下一步核实什么？<textarea name="check" maxlength="500" placeholder="招生名额、联系规定、邮箱出处、跟进日期等"></textarea></label>
+<label>联系进度<select name="stage"><option>待核实</option><option>准备联系</option><option>已发信</option><option>已回复</option><option>暂缓</option></select></label>
+<div class="tools"><button type="button" id="cancel">取消</button><button class="primary">保存到本机</button></div>
+</form>
+</dialog>
+</body></html>
