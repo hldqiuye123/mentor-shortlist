@@ -9,21 +9,22 @@
 <meta property="og:description" content="对照自己的项目和课题组近期论文，记录联系进度。免费免登录，记录仅保存在当前浏览器。">
 <meta property="og:type" content="website">
 <title>选导师对照表 · 考研复试 / 保研 / 申博 | ScholarReach</title>
-<link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <header><b><span class="mark">▤</span> ScholarReach</b><a href="#find">用简历找导师 ↓</a></header>
 <main>
 <section class="intro">
-<div><small>申请手记　/　01</small>
+<div>
 <h1>选导师对照表</h1>
-<p>哪位老师值得先联系？把你的项目和对方的论文放在一起看。</p></div>
-<div class="tools"><button id="print">打印</button><button id="export">导出 CSV ↓</button><button class="primary" id="add">＋ 添加导师</button></div>
+<p>对照项目和论文，决定先联系谁。</p></div>
+<div class="tools" id="actions" hidden><button class="primary" id="add">＋ 添加导师</button><button id="export">导出 CSV</button><button id="print">打印</button></div>
 </section>
 <noscript>请启用 JavaScript 以使用本地对照表。</noscript>
 <div class="bar"><strong id="numbers"></strong><span id="info" role="status"></span></div>
 <div id="list"></div>
+<nav class="letters" aria-label="第一封邮件模板"><b>写第一封邮件</b><div><a href="kaoyan.html" target="_blank" rel="noopener noreferrer">考研复试</a><a href="contact.html" target="_blank" rel="noopener noreferrer">保研推免</a><a href="phd.html" target="_blank" rel="noopener noreferrer">博士申请</a></div></nav>
 <details id="example" open>
 <summary>示例 · 两个组都做「弱光」，做夜间行人检测该先读哪篇？</summary>
 <div class="examples">
@@ -31,13 +32,15 @@
 <article><small>实验室 B　/　目标检测</small><h3>怎样减少夜间漏检？</h3>更接近你的任务。先翻实验表，确认有没有单列行人的检测结果，再查近期是否延续这个方向。</article>
 </div><p>以上是虚构的对照示例。招生与联系要求请以院系最新通知为准。</p>
 </details>
-<p>试写第一封联系邮件：<a href="kaoyan.html" target="_blank" rel="noopener noreferrer">考研复试</a> · <a href="contact.html" target="_blank" rel="noopener noreferrer">保研推免</a> · <a href="phd.html" target="_blank" rel="noopener noreferrer">博士申请</a>　<a href="mentor-contact.pdf">推免清单 PDF</a></p>
-<section id="find"><div><small>微信小程序　/　ScholarReach</small><h2>名单里还缺几位？</h2><p>在微信小程序搜索 <b>ScholarReach</b>，用简历匹配导师，查看相关论文和邮箱线索。部分功能需要积分。</p><p>表格内容不会同步到小程序。联系前，请到学校主页核实邮箱。</p>
-<p class="scan">微信内长按识别。也可以把码存到相册，再用微信「扫一扫」选图。</p>
+<section id="find"><div class="pitch"><h2>还没名单？<wbr><span>用简历找导师</span></h2>
+<p>微信搜 <b>ScholarReach</b><br>看论文，核对邮箱来源</p>
+<p class="scan">部分功能用积分<br>表格不会同步</p></div>
+<a class="code" href="scholarreach.jpg" target="_blank" rel="noopener noreferrer"><img src="scholarreach.jpg" alt="ScholarReach 正式小程序码" width="144" height="144">长按识别 · 点开放大</a>
+<div class="quick">
 <button hidden type="button" id="copy-name" class="primary">复制小程序名</button>
 <a href="scholarreach.jpg" download="ScholarReach.jpg" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">下载小程序码</a>
-<span id="copy-state" role="status"></span></div>
-<a href="scholarreach.jpg" target="_blank" rel="noopener noreferrer"><img src="scholarreach.jpg" alt="ScholarReach 正式小程序码" width="144" height="144">微信扫码 · 点开放大</a></section>
+<span id="copy-state" role="status"></span></div></section>
+<p class="guides">发信前核对院系官网上的邮箱和招生要求。<br><a href="kaoyan-guide.png" target="_blank" rel="noopener noreferrer">复试示例长图</a> · <a href="mentor-contact.pdf">推免清单 PDF</a></p>
 <section id="share-box" aria-label="分享空表">
 <div><strong>把空表发给同学</strong><p>只分享工具链接，不含你的名单或笔记。</p>
 <p><a href="https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.1.0/mentor-shortlist-v1.1.0.zip" target="_blank" rel="noopener noreferrer">下载空表和邮件模板（ZIP，含复试、推免、申博）</a></p></div>

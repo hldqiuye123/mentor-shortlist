@@ -40,14 +40,10 @@ function save() {
 function render() {
   const list = $('list');
   list.replaceChildren();
-  $('numbers').textContent = '候选 ' + records.length + ' 位　·　准备联系 ' + records.filter(r=>r.stage==='准备联系').length + ' 位';
+  document.querySelector('main').classList.toggle('has-records', records.length>0);
+  $('numbers').textContent = records.length ? '候选 ' + records.length + ' 位　·　准备联系 ' + records.filter(r=>r.stage==='准备联系').length + ' 位' : '';
+  $('add').textContent = records.length ? '＋ 添加导师' : '已有名单？添加导师';
   $('example').open = !records.length;
-  if (!records.length) {
-    const start = node('button','＋ 记录第一位导师');
-    start.className = 'start';
-    start.onclick = () => edit(-1);
-    list.append(start);
-  }
   records.forEach((r,i) => {
     const card = node('article','');
     const title = node('div','');
@@ -135,4 +131,5 @@ $('form').onsubmit = e => {
   $('editor').close();
   save();
 };
+$('actions').hidden = false;
 render();
