@@ -1,6 +1,6 @@
 # 选导师对照表 · Mentor Shortlist
 
-[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表（ZIP）](https://github.com/hldqiuye123/mentor-shortlist/archive/refs/heads/main.zip)
+[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表和邮件模板（ZIP，约 415 KB）](https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.0.0/mentor-shortlist-v1.0.0.zip)
 
 无需登录。离线使用时请先解压整个文件夹，再用浏览器打开 `index.html`。发给同学时请分享上面的链接，不要转发自己填过的 CSV。
 
