@@ -86,6 +86,38 @@ $('export').onclick = () => {
   setTimeout(()=>URL.revokeObjectURL(a.href),15000);
 };
 $('print').onclick = () => window.print();
+// Never derive the shared URL from location, saved records or the current form.
+const blankUrl = document.querySelector('link[rel="canonical"]').href;
+$('share-blank').onclick = async () => {
+  const state = $('share-state'), link = $('share-link');
+  state.textContent = '';
+  link.hidden = true;
+  if (navigator.share) {
+    try {
+      await navigator.share({title: '选导师对照表', url: blankUrl});
+      return;
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(blankUrl);
+    state.textContent = '已复制空表链接，粘贴给同学即可。';
+  } catch {
+    state.textContent = '请手动复制下面的空表链接。';
+    link.value = blankUrl;
+    link.hidden = false;
+    link.select();
+  }
+};
+$('copy-name').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText('ScholarReach');
+    $('copy-state').textContent = '已复制，去微信搜一搜粘贴即可。';
+  } catch {
+    $('copy-state').textContent = '请手动复制：ScholarReach';
+  }
+};
 $('add').onclick = () => edit(-1);
 $('cancel').onclick = () => $('editor').close();
 $('form').elements.who.oninput = e => e.target.setCustomValidity('');

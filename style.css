@@ -29,6 +29,14 @@ details{padding:22px;background:#f7eedb;border-radius:15px;margin:22px 0}
 details p,footer{font-size:14px}
 #find{background:#dcefea;border-radius:15px;margin-top:24px;padding:24px 32px;gap:32px}
 #find img{display:block;border-radius:14px;padding:5px;background:white}
+#find a{font-size:14px;text-align:center;white-space:nowrap}
+#find button{margin:10px 8px 0 0}
+#share-box{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:22px 0;border-bottom:1px solid var(--line)}
+#share-box p{margin:0}
+#share-state,#copy-state,#share-box p{font-size:14px}
+#share-state{width:100%;color:var(--green)}
+#share-state:empty,#share-link[hidden]{display:none}
+#share-link{margin:0}
 footer{padding:25px 0 40px}
 dialog{border:0;color:inherit;border-radius:18px;padding:22px;width:min(520px,94vw);max-height:90dvh}
 dialog::backdrop{background:#15272470}
@@ -37,4 +45,4 @@ label{font-weight:600}
 input,textarea,select{font-weight:400}
 dialog .tools{justify-content:end}
 @media(max-width:760px){body{padding:0 16px}header b{font-size:16px}header a{font-size:13px}.intro{padding:24px 0 12px}button{padding:9px 11px;font-size:14px}.tools{gap:6px}.examples,#list article{grid-template-columns:1fr;gap:10px}#list button{display:inline;margin-right:12px}#find{padding:20px;flex-direction:column;gap:10px}details{padding:16px}}
-@media print{header,.tools,button,details,#find,footer,#info,.intro p{display:none!important}body{padding:0}#list article{grid-template-columns:1fr 1fr 1.4fr 1fr;break-inside:avoid}}
+@media print{header,.tools,button,details,#find,#share-box,footer,#info,.intro p{display:none!important}body{padding:0}#list article{grid-template-columns:1fr 1fr 1.4fr 1fr;break-inside:avoid}}
