@@ -1,6 +1,8 @@
 # 选导师对照表 · Mentor Shortlist
 
-[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · 无需登录，也可下载整个仓库后在浏览器打开 index.html。
+[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表（ZIP）](https://github.com/hldqiuye123/mentor-shortlist/archive/refs/heads/main.zip)
+
+无需登录。离线使用时请先解压整个文件夹，再用浏览器打开 `index.html`。发给同学时请分享上面的链接，不要转发自己填过的 CSV。
 
 为考研复试、保研和申博准备的中文小工具。每位导师一行，把想解决的问题、最近读过的论文、还需要确认的事情放在一起，记录联系进度。可打印、导出 CSV，空表导出也可直接当模板用。
 
@@ -18,4 +20,4 @@
 
 ## 本地运行
 
-静态 HTML、CSS 和 JavaScript，无需安装依赖。也可在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，访问 http://127.0.0.1:8080/ 。开发使用了 Codex 辅助。
+静态 HTML、CSS 和 JavaScript，无需安装依赖。也可在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，访问 http://127.0.0.1:8080/ 。
