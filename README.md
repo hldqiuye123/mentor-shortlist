@@ -1,6 +1,14 @@
-# 选导师对照表 · Mentor Shortlist
+# 找外导与英文套磁信 · Mentor Shortlist
 
-[在线使用](https://hldqiuye123.github.io/mentor-shortlist/) · [下载离线空表和邮件模板（ZIP，含复试、推免、申博）](https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.1.0/mentor-shortlist-v1.1.0.zip)
+[外导联系清单](https://hldqiuye123.github.io/mentor-shortlist/) · [英文申博信](https://hldqiuye123.github.io/mentor-shortlist/overseas.html#phd) · [CSC 联培](https://hldqiuye123.github.io/mentor-shortlist/overseas.html#csc) · [博后](https://hldqiuye123.github.io/mentor-shortlist/overseas.html#postdoc)
+
+**方向很窄，只找到两三个组？** [看一位做雷达测心率的同学可以怎么找](https://hldqiuye123.github.io/mentor-shortlist/overseas.html#example)。示例对照两所美国大学公开的项目，区分能继续用同一种方法的组，和研究相同问题但需要换方法的组。研究经历不代表目前有招生名额。
+
+写给外导时，把方括号换成你做过的事，查清是否接受直接联系。三份英文草稿可以分别编辑，离开网页前请复制。不会自动发送邮件。
+
+## 其他资料 · 中文邮件与旧版空表
+
+[旧版离线 ZIP（不含英文信）](https://github.com/hldqiuye123/mentor-shortlist/releases/download/v1.1.0/mentor-shortlist-v1.1.0.zip)
 
 无需登录。离线使用时请先解压整个文件夹，再用浏览器打开 `index.html`。发给同学时请分享上面的链接，不要转发自己填过的 CSV。
 
